@@ -1,0 +1,12 @@
+========================================
+       AGRO-DRONE MISSION REPORT        
+========================================
+Date/Time:      2025-12-14 22:13:01
+Video Source:   orange_video.mov
+Target Mode:    Orange (Dense Clusters Mode)
+----------------------------------------
+Duration:       20.11 sec
+Average FPS:    18.1
+----------------------------------------
+TOTAL HARVEST:  115 pcs
+========================================

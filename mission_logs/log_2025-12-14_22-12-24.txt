@@ -1,0 +1,12 @@
+========================================
+       AGRO-DRONE MISSION REPORT        
+========================================
+Date/Time:      2025-12-14 22:12:24
+Video Source:   plum_video.mp4
+Target Mode:    Plum (High Sensitivity Mode)
+----------------------------------------
+Duration:       15.53 sec
+Average FPS:    21.3
+----------------------------------------
+TOTAL HARVEST:  30 pcs
+========================================
